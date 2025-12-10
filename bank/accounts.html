@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BankPro - Accounts</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo">BankPro</a>
+            <ul class="nav-links">
+                <li><a href="accounts.html">Accounts</a></li>
+                <li><a href="transactions.html">Transactions</a></li>
+            </ul>
+            <div class="nav-icons">
+                <i class="fas fa-search"></i>
+                <i class="fas fa-user-circle"></i>
+            </div>
+        </nav>
+    </header>
+
+    <section class="banner">
+        <div class="banner-content">
+            <h1>BankPro</h1>
+            <p>Manage Your Accounts</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="main-content">
+            <aside class="filters-section">
+                <div class="filter-group">
+                    <h3>Filter by Account Type</h3>
+                    <ul class="filter-options">
+                        <li>
+                            <input type="checkbox" id="savings">
+                            <label for="savings">Savings Account</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="current">
+                            <label for="current">Current Account</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="fixed">
+                            <label for="fixed">Fixed Deposit</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="salary">
+                            <label for="salary">Salary Account</label>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="filter-group">
+                    <h3>Filter by Status</h3>
+                    <ul class="filter-options">
+                        <li>
+                            <input type="checkbox" id="active">
+                            <label for="active">Active</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="inactive">
+                            <label for="inactive">Inactive</label>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="filter-group">
+                    <h3>Search Account</h3>
+                    <input type="text" class="search-box" placeholder="Search by account number or name">
+                </div>
+            </aside>
+
+            <section class="accounts-section">
+                <h2>Your Accounts</h2>
+                <div class="accounts-grid">
+                    <div class="account-card">
+                        <h3>Anil Sharma</h3>
+                        <p class="account-number">Account: ACC001234567</p>
+                        <p class="balance">₹1,24,500.00</p>
+                        <span class="status active">Active</span>
+                        <a href="single-account.html">
+                            <button class="view-details-btn">View Details</button>
+                        </a>
+                    </div>
+
+                    <div class="account-card">
+                        <h3>Priya Singh</h3>
+                        <p class="account-number">Account: ACC002345678</p>
+                        <p class="balance">₹83,205.50</p>
+                        <span class="status active">Active</span>
+                        <a href="single-account.html">
+                            <button class="view-details-btn">View Details</button>
+                        </a>
+                    </div>
+
+                    <div class="account-card">
+                        <h3>Rajesh Verma</h3>
+                        <p class="account-number">Account: ACC003456789</p>
+                        <p class="balance">₹2,56,807.75</p>
+                        <span class="status active">Active</span>
+                        <a href="single-account.html">
+                            <button class="view-details-btn">View Details</button>
+                        </a>
+                    </div>
+
+                    <div class="account-card">
+                        <h3>Sana Khan</h3>
+                        <p class="account-number">Account: ACC004567890</p>
+                        <p class="balance">₹52,000.00</p>
+                        <span class="status active">Active</span>
+                        <a href="single-account.html">
+                            <button class="view-details-btn">View Details</button>
+                        </a>
+                    </div>
+
+                    <div class="account-card">
+                        <h3>Vikram Menon</h3>
+                        <p class="account-number">Account: ACC005678901</p>
+                        <p class="balance">₹1,58,902.25</p>
+                        <span class="status active">Active</span>
+                        <a href="single-account.html">
+                            <button class="view-details-btn">View Details</button>
+                        </a>
+                    </div>
+
+                    <div class="account-card">
+                        <h3>Deepa Iyer</h3>
+                        <p class="account-number">Account: ACC006789012</p>
+                        <p class="balance">₹34,500.00</p>
+                        <span class="status inactive">Inactive</span>
+                        <a href="single-account.html">
+                            <button class="view-details-btn">View Details</button>
+                        </a>
+                    </div>
+
+                    <div class="account-card">
+                        <h3>Karan Bedi</h3>
+                        <p class="account-number">Account: ACC007890123</p>
+                        <p class="balance">₹4,21,005.50</p>
+                        <span class="status active">Active</span>
+                        <a href="single-account.html">
+                            <button class="view-details-btn">View Details</button>
+                        </a>
+                    </div>
+
+                    <div class="account-card">
+                        <h3>Neha Patel</h3>
+                        <p class="account-number">Account: ACC008901234</p>
+                        <p class="balance">₹97,500.00</p>
+                        <span class="status active">Active</span>
+                        <a href="single-account.html">
+                            <button class="view-details-btn">View Details</button>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <section class="partner-banks">
+            <h2>Our Partner Banks</h2>
+            <div class="banks-container">
+                <div class="banks-slider">
+                    <div class="bank-logo">SBI</div>
+                    <div class="bank-logo">HDFC Bank</div>
+                    <div class="bank-logo">ICICI Bank</div>
+                    <div class="bank-logo">Axis Bank</div>
+                    <div class="bank-logo">PNB</div>
+                    <div class="bank-logo">Kotak Bank</div>
+                    <div class="bank-logo">SBI</div>
+                    <div class="bank-logo">HDFC Bank</div>
+                    <div class="bank-logo">ICICI Bank</div>
+                    <div class="bank-logo">Axis Bank</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="newsletter">
+            <h2>NEWSLETTER</h2>
+            <p>Stay updated with the latest banking news and offers</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </section>
+
+        <section class="services">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3>Secure Banking</h3>
+                <p>Your financial security is our top priority with advanced encryption and fraud protection.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-headset"></i>
+                </div>
+                <h3>24x7 Support</h3>
+                <p>Round-the-clock customer support to assist you with all your banking needs.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <h3>Fast Transactions</h3>
+                <p>Lightning-fast transaction processing for seamless banking experience.</p>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                BANKPRO
+            </div>
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-twitter"></i>
+                    <i class="fab fa-youtube"></i>
+                    <i class="fab fa-linkedin"></i>
+                    <i class="fab fa-instagram"></i>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Banking Street, Bangalore City 12345</p>
+                <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                <p><i class="fas fa-envelope"></i> contact@bankpro.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 BankPro. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
